@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">
+        <div class="upper-part">
+          <img src="wind-7595553_1280.png" alt="" />
+          <div class="left-upper-part upper-part-item">
+            <div id="inputField">
+              <input id="cityInput" type="text" value="San Francisco" />
+              <i id="searchBtn" class="ri-search-2-line"></i>
+            </div>
+            <div>
+              <p id="date"></p>
+            </div>
+            <div class="weather-type">
+              <img id="weather-type-img" src="slightly-cloudy.png" alt="cloud" />
+              <p id="weather-type"><b>Cloudy</b></p>
+            </div>
+          </div>
+          <div class="right-upper-part upper-part-item">
+            <div class="location">
+              <p id="cityLocation">San Francisco</p>
+              <i class="ri-map-pin-2-fill"></i>
+            </div>
+            <h2>
+              <span id="temperature">27</span>
+              <i class="ri-celsius-fill"></i>
+            </h2>
+            <div class="more-details">
+              <div class="wind-humidity">
+                <i class="ri-windy-fill"></i>
+                <div>
+                  <p id="wind-speed">4km/hr</p>
+                  <p class="title-wind-humidity">Wind Speed</p>
+                </div>
+              </div>
+              <div class="wind-humidity">
+                <i class="ri-water-percent-fill"></i>
+                <div>
+                  <p id="humidity">60%</p>
+                  <p class="title-wind-humidity">Humidity</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>

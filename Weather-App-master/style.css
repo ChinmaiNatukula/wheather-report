@@ -1,0 +1,121 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  height: 100%;
+  width: 100%;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  background: linear-gradient(45deg, cyan, pink, grey);
+}
+.container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box {
+  height: 85vh;
+  max-width: 800px;
+  min-width: 400px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #1f1616ad;
+  box-shadow: inset 0px -2px 20px #000000bd;
+}
+.upper-part {
+  height: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  position: relative;
+}
+.upper-part::before {
+  content: "";
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  top: 0;
+  background: linear-gradient(45deg, rgb(23 169 15), black);
+  opacity: 0.4;
+}
+.upper-part > img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  position: absolute;
+  z-index: -2;
+  opacity: 0.5;
+}
+.upper-part-item {
+  padding: 2rem;
+  width: 40%;
+  text-align: center;
+  color: white;
+  font-size: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  z-index: 1;
+}
+.weather-type {
+  height: 100px;
+  width: 100px;
+}
+.weather-type #weather-type-img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+#inputField {
+  font-size: 2rem;
+  display: flex;
+  gap: 10px;
+}
+#inputField input {
+  font-size: 2rem;
+  border: none;
+  outline: none;
+  width: 100%;
+  background: transparent;
+  color: white;
+}
+#inputField i:hover {
+  cursor: pointer;
+}
+
+.location {
+  display: flex;
+  gap: 10px;
+}
+
+.right-upper-part h2 {
+  font-size: 2rem;
+}
+.title-wind-humidity {
+  font-size: 15px;
+  font-weight: 700;
+}
+.wind-humidity {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.wind-humidity i {
+  font-size: 40px;
+  margin-top: 20px;
+}
+
+.more-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
